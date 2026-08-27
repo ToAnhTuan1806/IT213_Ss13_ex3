@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ex3
+  ai:
+    openai:
+      api-key: sk-demo-mock-key-for-mcp-integration
+      chat:
+        options:
+          model: gpt-4o-mini
